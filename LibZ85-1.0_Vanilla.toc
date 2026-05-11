@@ -4,7 +4,7 @@
 ## Author: ChronicTinkerer
 ## Version: 1
 ## LoadOnDemand: 0
-## X-Curse-Project-ID:
+## X-Curse-Project-ID: 1539921
 ## X-License: MIT
 # NOTE: X-Wago-ID and X-WoWI-ID intentionally omitted on this Classic Era
 #       ship. Add the lines once the flavor is validated on those channels.
