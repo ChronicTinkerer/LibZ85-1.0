@@ -1,0 +1,21 @@
+## Interface: 120005,120007
+## Title: LibZ85-1.0
+## Notes: Standalone Z85 (ZeroMQ base85) encoder/decoder. Pack binary data into Lua-string-literal-safe ASCII. LibStub-registered as "LibZ85-1.0".
+## Author: ChronicTinkerer
+## Version: 1
+## LoadOnDemand: 0
+## X-Curse-Project-ID:
+## X-Wago-ID:
+## X-WoWI-ID:
+## X-License: MIT
+# CF / Wago / WoWI project IDs left blank until projects are created.
+# Fill them in once the standalone library has been published.
+
+# ----- Vendored LibStub (only loaded when LibZ85 runs as a standalone
+#       addon for development/testing; in production the consumer addon
+#       supplies its own LibStub via embeds and this is a no-op since
+#       LibStub is idempotent)
+embeds\LibStub\LibStub.lua
+
+# ----- Library
+LibZ85-1.0.lua

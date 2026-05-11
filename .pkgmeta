@@ -1,0 +1,28 @@
+# LibZ85-1.0 packaging manifest.
+# Consumed by BigWigsMods/packager v2 (see .github/workflows/release.yml).
+# Reference: https://github.com/BigWigsMods/packager
+
+# Folder name inside the published zip. Must match the .toc filename so WoW
+# can load the addon under the same name on user installs.
+package-as: LibZ85-1.0
+
+# Don't ship dev/build infrastructure to end users.
+ignore:
+  - .dev
+  - .vscode
+  - .idea
+  - "*.bat"
+  - "*.py"
+  - "*.ps1"
+  # Wago rejects packages whose TOC filenames carry a flavor suffix it
+  # doesn't recognize. `_XPTR` is not a WoW-canonical flavor; exclude it
+  # from the published zip. XPTR support stays in our local working tree
+  # for dev installs but never enters published builds.
+  - "*_XPTR.toc"
+
+# We do NOT use @project-version@ substitution; the version field carries
+# a sequential build-number bumped by release.ps1. The packager leaves
+# hardcoded `## Version:` lines untouched.
+
+# License is MIT; ship it inside the package so embedders see it.
+# (LICENSE is at the repo root and lives inside package-as by default.)

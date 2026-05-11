@@ -1,0 +1,24 @@
+# LibZ85-1.0 .gitignore
+#
+# All dev-local artifacts live under /.dev/ at the repo root.
+# One folder, one ignore line. (release.ps1 lives there too.)
+.dev/
+
+# Editor / IDE
+.vscode/
+.idea/
+.cursor/
+.claude/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc backups
+*.bak
+*.orig
+*.tmp

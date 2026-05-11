@@ -1,0 +1,14 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/..\FrameXML\UI.xsd">
+    <!--
+        Embedding manifest. Consumer addons reference this from their
+        embeds.xml (or directly from their addon .toc):
+
+            <Include file="Libs\LibZ85-1.0\LibZ85-1.0.xml"/>
+
+        Do not load LibStub here; the consumer addon provides its own
+        LibStub via its libs folder, and LibStub is idempotent so loading
+        it twice would be harmless anyway.
+    -->
+
+    <Script file="LibZ85-1.0.lua"/>
+</Ui>
